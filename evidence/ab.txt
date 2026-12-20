@@ -1,0 +1,2235 @@
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /
+Document Length:        7187 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.234 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      742184 bytes
+HTML transferred:       718700 bytes
+Requests per second:    427.28 [#/sec] (mean)
+Time per request:       2.340 [ms] (mean)
+Time per request:       2.340 [ms] (mean, across all concurrent requests)
+Transfer rate:          3096.89 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.7      2       4
+Waiting:        1    2   0.6      2       4
+Total:          1    2   0.6      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      3
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /
+Document Length:        7187 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.143 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      742396 bytes
+HTML transferred:       718700 bytes
+Requests per second:    701.07 [#/sec] (mean)
+Time per request:       1.426 [ms] (mean)
+Time per request:       1.426 [ms] (mean, across all concurrent requests)
+Transfer rate:          5082.70 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.6      1       4
+Waiting:        0    1   0.6      1       4
+Total:          0    1   0.6      1       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/01.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/01.svg
+Document Length:        7565 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.133 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      779096 bytes
+HTML transferred:       756500 bytes
+Requests per second:    751.66 [#/sec] (mean)
+Time per request:       1.330 [ms] (mean)
+Time per request:       1.330 [ms] (mean, across all concurrent requests)
+Transfer rate:          5718.89 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.5      1       3
+Waiting:        0    1   0.5      1       3
+Total:          0    1   0.6      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/01.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/01.svg
+Document Length:        7565 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.209 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      779100 bytes
+HTML transferred:       756500 bytes
+Requests per second:    479.42 [#/sec] (mean)
+Time per request:       2.086 [ms] (mean)
+Time per request:       2.086 [ms] (mean, across all concurrent requests)
+Transfer rate:          3647.62 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       1
+Processing:     0    2   0.5      2       2
+Waiting:        0    1   0.5      2       2
+Total:          0    2   0.6      2       3
+WARNING: The median and mean for the waiting time are not within a normal deviation
+        These results are probably not that reliable.
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/02.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/02.svg
+Document Length:        6560 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.218 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      678600 bytes
+HTML transferred:       656000 bytes
+Requests per second:    458.88 [#/sec] (mean)
+Time per request:       2.179 [ms] (mean)
+Time per request:       2.179 [ms] (mean, across all concurrent requests)
+Transfer rate:          3040.97 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.5      2       3
+Waiting:        1    2   0.6      2       3
+Total:          1    2   0.6      2       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/02.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/02.svg
+Document Length:        6560 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.124 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      678596 bytes
+HTML transferred:       656000 bytes
+Requests per second:    808.12 [#/sec] (mean)
+Time per request:       1.237 [ms] (mean)
+Time per request:       1.237 [ms] (mean, across all concurrent requests)
+Transfer rate:          5355.34 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.6      1       3
+Waiting:        0    1   0.6      1       3
+Total:          0    1   0.6      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/03.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/03.svg
+Document Length:        3165 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.126 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      339096 bytes
+HTML transferred:       316500 bytes
+Requests per second:    794.57 [#/sec] (mean)
+Time per request:       1.259 [ms] (mean)
+Time per request:       1.259 [ms] (mean, across all concurrent requests)
+Transfer rate:          2631.19 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.5      1       2
+Waiting:        0    1   0.5      1       2
+Total:          0    1   0.5      1       2
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      2
+ 100%      2 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/03.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/03.svg
+Document Length:        3165 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.218 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      339100 bytes
+HTML transferred:       316500 bytes
+Requests per second:    458.04 [#/sec] (mean)
+Time per request:       2.183 [ms] (mean)
+Time per request:       2.183 [ms] (mean, across all concurrent requests)
+Transfer rate:          1516.81 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     1    2   0.5      2       3
+Waiting:        0    2   0.5      2       3
+Total:          1    2   0.5      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/04.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/04.svg
+Document Length:        17923 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.188 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1815000 bytes
+HTML transferred:       1792300 bytes
+Requests per second:    530.93 [#/sec] (mean)
+Time per request:       1.883 [ms] (mean)
+Time per request:       1.883 [ms] (mean, across all concurrent requests)
+Transfer rate:          9410.51 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    1   0.5      1       3
+Waiting:        1    1   0.5      1       3
+Total:          1    2   0.6      2       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/04.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/04.svg
+Document Length:        17923 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.120 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      1814996 bytes
+HTML transferred:       1792300 bytes
+Requests per second:    832.98 [#/sec] (mean)
+Time per request:       1.201 [ms] (mean)
+Time per request:       1.201 [ms] (mean, across all concurrent requests)
+Transfer rate:          14764.20 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.6      1       2
+Waiting:        0    1   0.5      1       2
+Total:          0    1   0.6      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/05.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/05.svg
+Document Length:        6605 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.132 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      683096 bytes
+HTML transferred:       660500 bytes
+Requests per second:    758.60 [#/sec] (mean)
+Time per request:       1.318 [ms] (mean)
+Time per request:       1.318 [ms] (mean, across all concurrent requests)
+Transfer rate:          5060.54 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.5      1       2
+Waiting:        0    1   0.5      1       2
+Total:          0    1   0.5      1       2
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      2
+ 100%      2 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/05.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/05.svg
+Document Length:        6605 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.174 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      683100 bytes
+HTML transferred:       660500 bytes
+Requests per second:    576.11 [#/sec] (mean)
+Time per request:       1.736 [ms] (mean)
+Time per request:       1.736 [ms] (mean, across all concurrent requests)
+Transfer rate:          3843.15 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     1    1   0.5      1       2
+Waiting:        0    1   0.5      1       2
+Total:          1    2   0.5      2       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/06.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/06.svg
+Document Length:        7561 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.186 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      778700 bytes
+HTML transferred:       756100 bytes
+Requests per second:    537.24 [#/sec] (mean)
+Time per request:       1.861 [ms] (mean)
+Time per request:       1.861 [ms] (mean, across all concurrent requests)
+Transfer rate:          4085.43 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     1    2   0.5      1       3
+Waiting:        0    1   0.6      1       3
+Total:          1    2   0.5      2       3
+WARNING: The median and mean for the processing time are not within a normal deviation
+        These results are probably not that reliable.
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/06.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/06.svg
+Document Length:        7561 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.125 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      778696 bytes
+HTML transferred:       756100 bytes
+Requests per second:    800.58 [#/sec] (mean)
+Time per request:       1.249 [ms] (mean)
+Time per request:       1.249 [ms] (mean, across all concurrent requests)
+Transfer rate:          6087.99 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.5      1       3
+Waiting:        0    1   0.5      1       3
+Total:          0    1   0.5      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/07.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/07.svg
+Document Length:        3171 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.123 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      339696 bytes
+HTML transferred:       317100 bytes
+Requests per second:    811.87 [#/sec] (mean)
+Time per request:       1.232 [ms] (mean)
+Time per request:       1.232 [ms] (mean, across all concurrent requests)
+Transfer rate:          2693.24 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.6      1       3
+Waiting:        0    1   0.6      1       3
+Total:          0    1   0.6      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/07.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/07.svg
+Document Length:        3171 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.182 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      339700 bytes
+HTML transferred:       317100 bytes
+Requests per second:    548.47 [#/sec] (mean)
+Time per request:       1.823 [ms] (mean)
+Time per request:       1.823 [ms] (mean, across all concurrent requests)
+Transfer rate:          1819.47 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     0    2   0.7      1       3
+Waiting:        0    1   0.7      1       3
+Total:          1    2   0.7      2       4
+WARNING: The median and mean for the processing time are not within a normal deviation
+        These results are probably not that reliable.
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      3
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/08.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/08.svg
+Document Length:        6788 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.238 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      701400 bytes
+HTML transferred:       678800 bytes
+Requests per second:    420.28 [#/sec] (mean)
+Time per request:       2.379 [ms] (mean)
+Time per request:       2.379 [ms] (mean, across all concurrent requests)
+Transfer rate:          2878.75 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.7      2       4
+Waiting:        1    2   0.7      2       4
+Total:          1    2   0.7      2       5
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      3
+  90%      3
+  95%      4
+  98%      5
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/08.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/08.svg
+Document Length:        6788 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.146 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      701396 bytes
+HTML transferred:       678800 bytes
+Requests per second:    687.01 [#/sec] (mean)
+Time per request:       1.456 [ms] (mean)
+Time per request:       1.456 [ms] (mean, across all concurrent requests)
+Transfer rate:          4705.73 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.7      1       5
+Waiting:        0    1   0.7      1       5
+Total:          0    1   0.7      1       5
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      4
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/09.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/09.svg
+Document Length:        8369 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.138 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      859696 bytes
+HTML transferred:       836900 bytes
+Requests per second:    723.71 [#/sec] (mean)
+Time per request:       1.382 [ms] (mean)
+Time per request:       1.382 [ms] (mean, across all concurrent requests)
+Transfer rate:          6075.92 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.7      1       4
+Waiting:        0    1   0.8      1       4
+Total:          0    1   0.8      1       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/09.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/09.svg
+Document Length:        8369 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.199 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      859502 bytes
+HTML transferred:       836900 bytes
+Requests per second:    502.25 [#/sec] (mean)
+Time per request:       1.991 [ms] (mean)
+Time per request:       1.991 [ms] (mean, across all concurrent requests)
+Transfer rate:          4215.69 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       2
+Processing:     0    2   0.8      2       5
+Waiting:        0    2   0.8      1       5
+Total:          1    2   0.8      2       5
+WARNING: The median and mean for the waiting time are not within a normal deviation
+        These results are probably not that reliable.
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      4
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/10.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/10.svg
+Document Length:        16123 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.222 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1635200 bytes
+HTML transferred:       1612300 bytes
+Requests per second:    451.17 [#/sec] (mean)
+Time per request:       2.216 [ms] (mean)
+Time per request:       2.216 [ms] (mean, across all concurrent requests)
+Transfer rate:          7204.68 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.6      0       2
+Processing:     1    2   0.6      2       4
+Waiting:        1    2   0.6      1       4
+Total:          1    2   0.8      2       4
+WARNING: The median and mean for the waiting time are not within a normal deviation
+        These results are probably not that reliable.
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      3
+  95%      4
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/10.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/10.svg
+Document Length:        16123 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.153 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      1635196 bytes
+HTML transferred:       1612300 bytes
+Requests per second:    651.57 [#/sec] (mean)
+Time per request:       1.535 [ms] (mean)
+Time per request:       1.535 [ms] (mean, across all concurrent requests)
+Transfer rate:          10404.70 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    2   0.8      2       4
+Waiting:        0    1   0.8      1       4
+Total:          0    2   0.8      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/11.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/11.svg
+Document Length:        7565 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.147 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      779296 bytes
+HTML transferred:       756500 bytes
+Requests per second:    679.62 [#/sec] (mean)
+Time per request:       1.471 [ms] (mean)
+Time per request:       1.471 [ms] (mean, across all concurrent requests)
+Transfer rate:          5172.16 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.8      1       5
+Waiting:        0    1   0.8      1       5
+Total:          0    1   0.8      1       5
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      4
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/11.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/11.svg
+Document Length:        7565 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.213 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      779300 bytes
+HTML transferred:       756500 bytes
+Requests per second:    469.23 [#/sec] (mean)
+Time per request:       2.131 [ms] (mean)
+Time per request:       2.131 [ms] (mean, across all concurrent requests)
+Transfer rate:          3571.04 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       1
+Processing:     1    2   0.6      2       4
+Waiting:        1    2   0.6      2       4
+Total:          1    2   0.6      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/12.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/12.svg
+Document Length:        6800 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.220 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      702800 bytes
+HTML transferred:       680000 bytes
+Requests per second:    454.02 [#/sec] (mean)
+Time per request:       2.203 [ms] (mean)
+Time per request:       2.203 [ms] (mean, across all concurrent requests)
+Transfer rate:          3116.03 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       1
+Processing:     0    2   0.7      2       4
+Waiting:        0    2   0.6      2       4
+Total:          1    2   0.6      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      3
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/12.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/12.svg
+Document Length:        6800 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.137 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      702796 bytes
+HTML transferred:       680000 bytes
+Requests per second:    729.50 [#/sec] (mean)
+Time per request:       1.371 [ms] (mean)
+Time per request:       1.371 [ms] (mean, across all concurrent requests)
+Transfer rate:          5006.71 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     1    1   0.5      1       3
+Waiting:        0    1   0.5      1       2
+Total:          1    1   0.5      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/13.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/13.svg
+Document Length:        16043 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.116 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      1627196 bytes
+HTML transferred:       1604300 bytes
+Requests per second:    861.66 [#/sec] (mean)
+Time per request:       1.161 [ms] (mean)
+Time per request:       1.161 [ms] (mean, across all concurrent requests)
+Transfer rate:          13692.29 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.5      1       2
+Waiting:        0    1   0.5      1       2
+Total:          0    1   0.5      1       2
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      1
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      2
+ 100%      2 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/13.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/13.svg
+Document Length:        16043 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.221 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1627200 bytes
+HTML transferred:       1604300 bytes
+Requests per second:    452.13 [#/sec] (mean)
+Time per request:       2.212 [ms] (mean)
+Time per request:       2.212 [ms] (mean, across all concurrent requests)
+Transfer rate:          7184.70 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       1
+Processing:     1    2   0.5      2       3
+Waiting:        1    2   0.5      2       3
+Total:          1    2   0.5      2       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/14.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/14.svg
+Document Length:        3171 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.246 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      339900 bytes
+HTML transferred:       317100 bytes
+Requests per second:    406.34 [#/sec] (mean)
+Time per request:       2.461 [ms] (mean)
+Time per request:       2.461 [ms] (mean, across all concurrent requests)
+Transfer rate:          1348.79 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.8      0       6
+Processing:     1    2   0.5      2       3
+Waiting:        1    2   0.5      2       3
+Total:          1    2   0.8      2       7
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      3
+  90%      3
+  95%      3
+  98%      6
+  99%      7
+ 100%      7 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/14.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/14.svg
+Document Length:        3171 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.121 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      339896 bytes
+HTML transferred:       317100 bytes
+Requests per second:    825.23 [#/sec] (mean)
+Time per request:       1.212 [ms] (mean)
+Time per request:       1.212 [ms] (mean, across all concurrent requests)
+Transfer rate:          2739.19 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.6      1       2
+Waiting:        0    1   0.5      1       2
+Total:          0    1   0.6      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/15.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/15.svg
+Document Length:        7555 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.236 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      778296 bytes
+HTML transferred:       755500 bytes
+Requests per second:    423.03 [#/sec] (mean)
+Time per request:       2.364 [ms] (mean)
+Time per request:       2.364 [ms] (mean, across all concurrent requests)
+Transfer rate:          3215.26 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     1    2   4.2      2      42
+Waiting:        1    2   4.2      2      42
+Total:          1    2   4.2      2      42
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      9
+  99%     42
+ 100%     42 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/15.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/15.svg
+Document Length:        7555 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.224 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      778300 bytes
+HTML transferred:       755500 bytes
+Requests per second:    446.08 [#/sec] (mean)
+Time per request:       2.242 [ms] (mean)
+Time per request:       2.242 [ms] (mean, across all concurrent requests)
+Transfer rate:          3390.47 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.6      2       3
+Waiting:        1    2   0.6      2       3
+Total:          1    2   0.7      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      3
+  90%      3
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/16.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/16.svg
+Document Length:        6786 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.233 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      701400 bytes
+HTML transferred:       678600 bytes
+Requests per second:    429.00 [#/sec] (mean)
+Time per request:       2.331 [ms] (mean)
+Time per request:       2.331 [ms] (mean, across all concurrent requests)
+Transfer rate:          2938.50 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     1    2   0.6      2       4
+Waiting:        1    2   0.6      2       3
+Total:          1    2   0.6      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      3
+  90%      3
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/16.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/16.svg
+Document Length:        6786 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.133 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      701396 bytes
+HTML transferred:       678600 bytes
+Requests per second:    751.60 [#/sec] (mean)
+Time per request:       1.331 [ms] (mean)
+Time per request:       1.331 [ms] (mean, across all concurrent requests)
+Transfer rate:          5148.12 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.5      1       3
+Waiting:        0    1   0.5      1       3
+Total:          0    1   0.6      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/17.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/17.svg
+Document Length:        6605 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.137 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      683296 bytes
+HTML transferred:       660500 bytes
+Requests per second:    731.66 [#/sec] (mean)
+Time per request:       1.367 [ms] (mean)
+Time per request:       1.367 [ms] (mean, across all concurrent requests)
+Transfer rate:          4882.21 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.5      1       3
+Waiting:        0    1   0.5      1       2
+Total:          0    1   0.5      1       3
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      2
+  99%      3
+ 100%      3 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/17.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/17.svg
+Document Length:        6605 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.237 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      683300 bytes
+HTML transferred:       660500 bytes
+Requests per second:    422.25 [#/sec] (mean)
+Time per request:       2.368 [ms] (mean)
+Time per request:       2.368 [ms] (mean, across all concurrent requests)
+Transfer rate:          2817.61 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.6      2       4
+Waiting:        1    2   0.6      2       4
+Total:          1    2   0.6      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      3
+  90%      3
+  95%      3
+  98%      4
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/18.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/18.svg
+Document Length:        7569 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.219 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      779700 bytes
+HTML transferred:       756900 bytes
+Requests per second:    457.33 [#/sec] (mean)
+Time per request:       2.187 [ms] (mean)
+Time per request:       2.187 [ms] (mean, across all concurrent requests)
+Transfer rate:          3482.25 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     1    2   0.6      2       3
+Waiting:        1    2   0.6      2       3
+Total:          1    2   0.6      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      3
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/18.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/18.svg
+Document Length:        7569 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.143 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      779696 bytes
+HTML transferred:       756900 bytes
+Requests per second:    699.86 [#/sec] (mean)
+Time per request:       1.429 [ms] (mean)
+Time per request:       1.429 [ms] (mean, across all concurrent requests)
+Transfer rate:          5328.88 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.9      1       7
+Waiting:        0    1   0.9      1       7
+Total:          0    1   0.9      1       7
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      4
+  99%      7
+ 100%      7 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/19.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/19.svg
+Document Length:        3167 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.133 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      339496 bytes
+HTML transferred:       316700 bytes
+Requests per second:    750.13 [#/sec] (mean)
+Time per request:       1.333 [ms] (mean)
+Time per request:       1.333 [ms] (mean, across all concurrent requests)
+Transfer rate:          2486.96 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.7      1       6
+Waiting:        0    1   0.7      1       6
+Total:          0    1   0.7      1       6
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      6
+ 100%      6 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/19.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/19.svg
+Document Length:        3167 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.244 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      339500 bytes
+HTML transferred:       316700 bytes
+Requests per second:    409.70 [#/sec] (mean)
+Time per request:       2.441 [ms] (mean)
+Time per request:       2.441 [ms] (mean, across all concurrent requests)
+Transfer rate:          1358.33 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       3
+Processing:     0    2   0.8      2       6
+Waiting:        0    2   0.8      2       6
+Total:          1    2   1.0      2       7
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      3
+  95%      4
+  98%      6
+  99%      7
+ 100%      7 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/20.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/20.svg
+Document Length:        8572 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.258 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      880000 bytes
+HTML transferred:       857200 bytes
+Requests per second:    387.97 [#/sec] (mean)
+Time per request:       2.578 [ms] (mean)
+Time per request:       2.578 [ms] (mean, across all concurrent requests)
+Transfer rate:          3334.10 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       1
+Processing:     1    2   0.9      2       7
+Waiting:        1    2   0.9      2       7
+Total:          1    2   0.9      2       7
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      3
+  80%      3
+  90%      3
+  95%      3
+  98%      6
+  99%      7
+ 100%      7 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/20.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/20.svg
+Document Length:        8572 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.146 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      879996 bytes
+HTML transferred:       857200 bytes
+Requests per second:    685.83 [#/sec] (mean)
+Time per request:       1.458 [ms] (mean)
+Time per request:       1.458 [ms] (mean, across all concurrent requests)
+Transfer rate:          5893.81 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.9      1       5
+Waiting:        0    1   0.9      1       5
+Total:          0    1   0.9      1       5
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      3
+  98%      5
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/21.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/21.svg
+Document Length:        9332 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.143 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      955996 bytes
+HTML transferred:       933200 bytes
+Requests per second:    699.27 [#/sec] (mean)
+Time per request:       1.430 [ms] (mean)
+Time per request:       1.430 [ms] (mean, across all concurrent requests)
+Transfer rate:          6528.28 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.6      1       5
+Waiting:        0    1   0.5      1       4
+Total:          0    1   0.7      1       6
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      4
+  99%      6
+ 100%      6 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/21.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/21.svg
+Document Length:        9332 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.216 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      956000 bytes
+HTML transferred:       933200 bytes
+Requests per second:    462.74 [#/sec] (mean)
+Time per request:       2.161 [ms] (mean)
+Time per request:       2.161 [ms] (mean, across all concurrent requests)
+Transfer rate:          4320.07 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       2
+Processing:     1    2   0.7      2       6
+Waiting:        1    2   0.7      2       6
+Total:          1    2   0.6      2       6
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      3
+  95%      3
+  98%      3
+  99%      6
+ 100%      6 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/22.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/22.svg
+Document Length:        6562 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.236 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      679000 bytes
+HTML transferred:       656200 bytes
+Requests per second:    424.57 [#/sec] (mean)
+Time per request:       2.355 [ms] (mean)
+Time per request:       2.355 [ms] (mean, across all concurrent requests)
+Transfer rate:          2815.29 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.4      0       2
+Processing:     1    2   0.7      2       4
+Waiting:        1    2   0.7      2       4
+Total:          1    2   0.8      2       5
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      3
+  90%      3
+  95%      4
+  98%      4
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/22.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/22.svg
+Document Length:        6562 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.128 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      678996 bytes
+HTML transferred:       656200 bytes
+Requests per second:    779.41 [#/sec] (mean)
+Time per request:       1.283 [ms] (mean)
+Time per request:       1.283 [ms] (mean, across all concurrent requests)
+Transfer rate:          5168.13 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.1      0       1
+Processing:     0    1   0.7      1       5
+Waiting:        0    1   0.6      1       4
+Total:          0    1   0.7      1       5
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      1
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      5
+ 100%      5 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/23.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/23.svg
+Document Length:        16141 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.135 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      1636996 bytes
+HTML transferred:       1614100 bytes
+Requests per second:    741.05 [#/sec] (mean)
+Time per request:       1.349 [ms] (mean)
+Time per request:       1.349 [ms] (mean, across all concurrent requests)
+Transfer rate:          11846.70 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    1   0.6      1       4
+Waiting:        0    1   0.6      1       3
+Total:          0    1   0.6      1       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      1
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      4
+ 100%      4 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/23.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/23.svg
+Document Length:        16141 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.261 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      1637000 bytes
+HTML transferred:       1614100 bytes
+Requests per second:    382.96 [#/sec] (mean)
+Time per request:       2.611 [ms] (mean)
+Time per request:       2.611 [ms] (mean, across all concurrent requests)
+Transfer rate:          6122.10 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.9      2       7
+Waiting:        1    2   0.9      2       6
+Total:          1    2   0.9      2       9
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      3
+  80%      3
+  90%      3
+  95%      4
+  98%      6
+  99%      9
+ 100%      9 (longest request)
+
+$ ab -q -n 100 -c 1 http://127.0.0.1:64291/images/24.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64291
+
+Document Path:          /images/24.svg
+Document Length:        3161 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.280 seconds
+Complete requests:      100
+Failed requests:        0
+Total transferred:      338900 bytes
+HTML transferred:       316100 bytes
+Requests per second:    356.71 [#/sec] (mean)
+Time per request:       2.803 [ms] (mean)
+Time per request:       2.803 [ms] (mean, across all concurrent requests)
+Transfer rate:          1180.55 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.5      0       2
+Processing:     1    2   0.8      2       5
+Waiting:        1    2   0.8      2       5
+Total:          1    2   0.9      2       6
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      3
+  75%      3
+  80%      3
+  90%      4
+  95%      4
+  98%      6
+  99%      6
+ 100%      6 (longest request)
+
+$ ab -q -n 100 -c 1 -k http://127.0.0.1:64292/images/24.svg
+This is ApacheBench, Version 2.3
+Copyright 1996 Adam Twiss, Zeus Technology Ltd, http://web.archive.org/web/20000304112933/http://www.zeustech.net/
+Licensed to The Apache Software Foundation, http://www.apache.org/
+
+Benchmarking 127.0.0.1 (be patient).....done
+
+
+Server Software:        
+Server Hostname:        127.0.0.1
+Server Port:            64292
+
+Document Path:          /images/24.svg
+Document Length:        3161 bytes
+
+Concurrency Level:      1
+Time taken for tests:   0.153 seconds
+Complete requests:      100
+Failed requests:        0
+Keep-Alive requests:    99
+Total transferred:      338896 bytes
+HTML transferred:       316100 bytes
+Requests per second:    653.87 [#/sec] (mean)
+Time per request:       1.529 [ms] (mean)
+Time per request:       1.529 [ms] (mean, across all concurrent requests)
+Transfer rate:          2164.01 [Kbytes/sec] received
+
+Connection Times (ms)
+              min  mean[+/-sd] median   max
+Connect:        0    0   0.0      0       0
+Processing:     0    2   0.7      2       4
+Waiting:        0    1   0.6      1       3
+Total:          0    2   0.7      2       4
+
+Percentage of the requests served within a certain time (ms)
+  50%      2
+  66%      2
+  75%      2
+  80%      2
+  90%      2
+  95%      2
+  98%      3
+  99%      4
+ 100%      4 (longest request)
+

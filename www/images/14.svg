@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+<title>Afterglow</title><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#9fc7bf"/><stop offset="1" stop-color="#ffe4b6"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#7da49a"/><stop offset="1" stop-color="#2b525a"/></linearGradient>
+<pattern id="paper" width="51" height="53" patternUnits="userSpaceOnUse"><path stroke="#fff7d9" stroke-opacity=".32" d="
+M14 12h1M31 50h1M27 44h1M25 32h1M39 21h1M17 35h1M20 17h1M5 9h1M8 30h1M15 36h1M15 30h1M6 39h1M14 49h1M38 24h1M18 51h1M6 29h1M9 12h1M35 16h1M47 10h1M45 23h1M21 35h1M31 19h1M6 37h1M24 27h1M34 19h1M44 2h1M28 32h1M37 35h1M28 47h1M37 37h1M17 52h1M39 7h1M23 13h1M36 24h1M43 36h1M34 47h1M42 14h1M18 32h1M45 11h1M19 22h1M27 41h1M27 28h1M9 44h1M13 47h1M17 29h1M41 49h1M20 0h1M39 11h1M19 10h1M1 38h1M49 40h1M49 30h1M44 40h1M15 23h1M0 11h1M48 6h1M39 49h1M9 26h1M17 22h1M17 47h1M19 32h1M17 39h1M25 25h1M14 31h1M46 28h1"/></pattern></defs>
+<rect width="600" height="420" fill="url(#sky)"/>
+<circle cx="167" cy="116" r="67" fill="#f17c41" opacity="0.09"/>
+<circle cx="167" cy="116" r="55" fill="#f17c41" opacity="1"/>
+<path fill="#ffe4b6" d="M302 179q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe4b6" d="M466 140q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe4b6" d="M468 71q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe4b6" d="M413 67q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe4b6" d="M232 173q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe4b6" d="M485 132q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe4b6" d="M9 81q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#7da49a" d="M-10 241 Q92 233 185 168 Q255 180 620 249 V430H-10Z" />
+<path fill="#162e38" d="M185 168 Q255 180 620 249V430H85 Q311 206 185 168" opacity=".32"/>
+<path fill="#507f7c" d="M-10 298 Q70 290 140 225 Q210 237 620 306 V430H-10Z" />
+<path fill="#162e38" d="M140 225 Q210 237 620 306V430H40 Q266 263 140 225" opacity=".32"/>
+<path fill="#2b525a" d="M-10 355 Q131 347 263 282 Q333 294 620 363 V430H-10Z" />
+<path fill="#162e38" d="M263 282 Q333 294 620 363V430H163 Q389 320 263 282" opacity=".32"/>
+<path fill="#162e38" d="M-10 412 Q229 404 459 339 Q529 351 620 420 V430H-10Z" />
+<path fill="#162e38" d="M459 339 Q529 351 620 420V430H359 Q585 377 459 339" opacity=".32"/>
+<path fill="#162e38" d="M185 260l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="188" cy="244" r="2" fill="#162e38" opacity="1"/>
+<path fill="#162e38" d="M206 254l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="209" cy="238" r="2" fill="#162e38" opacity="1"/>
+<path fill="#162e38" d="M227 248l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="230" cy="232" r="2" fill="#162e38" opacity="1"/>
+<path fill="#162e38" d="M385 90q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q395 92 385 90" />
+<path fill="#162e38" d="M422 71q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q432 73 422 71" />
+<path fill="#162e38" d="M459 56q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q469 58 459 56" />
+<rect width="600" height="420" fill="url(#paper)"/></svg>

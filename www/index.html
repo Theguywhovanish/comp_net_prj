@@ -1,0 +1,127 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<link rel="icon" href="data:,">
+<title>Landscape studies · HTTP Lab</title>
+<style>
+:root{--ink:#222d2b;--muted:#58635e;--line:#d9d9ce;--accent:#a63e21}
+*{box-sizing:border-box}
+body{margin:0;background:#f9f8f3;color:var(--ink);font:16px/1.5 Arial,sans-serif}
+main,header,footer{width:min(1440px,90%);margin:auto}
+header,footer,.brand,.controls,.status,.intro,.stats,button,dialog div{display:flex;align-items:center}
+header,footer,.intro,dialog div{justify-content:space-between}
+header{height:78px;border-bottom:1px solid var(--line)}
+.brand{gap:12px;font-size:19px;letter-spacing:-.7px;font-weight:700}
+.controls{gap:25px}
+.status{gap:9px;color:var(--muted);font-size:14px}
+.status:before{content:"";width:8px;height:8px;background:#458266;border-radius:50%}
+button{cursor:pointer;background:transparent;color:inherit;border:0;padding:0;font:inherit}
+button:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+#reload,dialog button{gap:9px;border:1px solid #c3c7bc;padding:8px 15px;border-radius:30px;font-size:14px;font-weight:600}
+#reload:hover,dialog button:hover{background:#eaeae2}
+.intro{margin:clamp(32px,4.5vw,72px) 0 38px;gap:24px;align-items:flex-end}
+h1{font:normal clamp(42px,4.9vw,78px)/1.08 Georgia,serif;letter-spacing:-.055em;margin:14px 0 0}
+.eyebrow,dt,.num,footer{font:12px/1.5 Consolas,monospace;text-transform:uppercase;letter-spacing:.085em}
+.eyebrow{color:var(--accent);font-weight:bold}
+.stats{gap:clamp(18px,2.8vw,48px);margin:0 0 3px}
+dt{color:var(--muted);letter-spacing:.045em}
+dd{font:normal clamp(23px,2.1vw,34px)/1.2 Georgia,serif;letter-spacing:-.04em;margin:6px 0 0;font-variant-numeric:tabular-nums}
+#grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:30px clamp(14px,1.6vw,28px)}
+.tile{display:block;text-align:left}
+.art{overflow:hidden;border-radius:5px;display:block;aspect-ratio:10/7;background:#ecebe4}
+img{width:100%;height:auto;display:block;transition:transform .35s ease}
+.tile:hover img{transform:scale(1.03)}
+.caption{display:flex;gap:11px;align-items:center;margin-top:12px;font-size:16px;font-weight:500;letter-spacing:-.025em}
+.num{color:var(--accent)}
+.caption:after{content:"↗";margin-left:auto;color:var(--muted)}
+footer{padding:26px 0;margin-top:48px;border-top:1px solid var(--line);color:var(--muted)}
+dialog{padding:16px;border:0;background:#f9f8f3;color:var(--ink);border-radius:8px;width:min(92vw,100vh,970px)}
+dialog::backdrop{background:#142121cb}
+dialog div{margin-top:14px;gap:8px}
+#title{margin-right:auto;font:20px Georgia,serif}
+@media(max-width:1080px){#grid{grid-template-columns:repeat(3,minmax(0,1fr))}.intro{align-items:flex-start;flex-direction:column}.stats{gap:40px}}
+@media(max-width:720px){#grid{grid-template-columns:repeat(2,minmax(0,1fr));row-gap:23px}.stats{width:100%;justify-content:space-between;gap:6px}.controls{gap:14px}.status{font-size:12px}.brand{font-size:16px;gap:7px}#reload{padding:8px}#reload span,.caption:after,footer span:last-child{display:none}.caption{font-size:14px;gap:6px}.num,dt{font-size:10px}header{height:64px}dialog button{padding:6px 9px}#title{font-size:16px}.intro{margin-bottom:24px}}
+@media(prefers-reduced-motion:reduce){img{transition:none}}
+</style>
+</head>
+<body>
+<header>
+  <div class="brand"><svg width="34" height="34" viewBox="0 0 34 34" aria-hidden="true"><rect width="34" height="34" rx="8" fill="#bb4c2e"/><circle cx="23" cy="10" r="4" fill="#fff0cf"/><path d="M4 25l9-15 6 10 4-5 7 10Z" fill="#fff0cf"/></svg>HTTP Lab</div>
+  <div class="controls">
+    <span class="status" id="policy">Local server</span>
+    <button id="reload" aria-label="Reload page" onclick="location.reload()">
+      <svg width="16" height="16" viewBox="0 0 16 16" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M14 7a6 6 0 1 0-.5 4M14 2v5H9"/></svg><span>Reload</span>
+    </button>
+  </div>
+</header>
+<main>
+  <div class="intro">
+    <div><div class="eyebrow">HTTP/1.1 &nbsp; / &nbsp; Static file gallery</div><h1>Landscape studies</h1></div>
+    <dl class="stats" aria-live="polite">
+      <div><dt>Images</dt><dd id="loaded">0 / 24</dd></div>
+      <div><dt>TCP connections</dt><dd id="connections">—</dd></div>
+      <div><dt>Page load</dt><dd id="timing">—</dd></div>
+    </dl>
+  </div>
+  <section id="grid" aria-label="Illustrations"></section>
+</main>
+<footer><span>24 SVG files &nbsp; / &nbsp; 1 HTML file</span><span>Python TCP socket server</span></footer>
+<dialog aria-labelledby="title">
+  <section id="view"></section>
+  <div><span id="title"></span><button id="prev" aria-label="Previous image">←</button><button id="next" aria-label="Next image">→</button><button id="close">Close</button></div>
+</dialog>
+<script>
+const $ = id => document.getElementById(id);
+const names = [
+  "Sunset ridge","The blue inlet","Golden hour","Moonlit pines",
+  "Tidal pools","The high pass","Eastern dunes","Harbour light",
+  "Rising tide","Echo valley","Cold morning","Seaside cliffs",
+  "River bend","Afterglow","Low clouds","Blue hour",
+  "Quiet water","Winter light","Ridge walk","The headland",
+  "First snow","Amber coast","Night crossing","Distant hills"
+];
+const dialog = document.querySelector("dialog");
+let selected;
+function restore() {
+  if ($("view").firstChild) document.querySelectorAll(".art")[selected].append($("view").firstChild);
+}
+function show(i) {
+  restore();
+  selected = (i + names.length) % names.length;
+  $("view").append(document.querySelectorAll(".art")[selected].firstChild);
+  $("title").textContent = names[selected];
+  if (!dialog.open) dialog.showModal();
+}
+$("prev").onclick = () => show(selected - 1);
+$("next").onclick = () => show(selected + 1);
+$("close").onclick = () => dialog.close();
+dialog.onclose = restore;
+dialog.onkeydown = ev => {
+  if (ev.key === "ArrowLeft") show(selected - 1);
+  if (ev.key === "ArrowRight") show(selected + 1);
+};
+names.forEach((title,i) => {
+  const num = String(i+1).padStart(2,"0");
+  const tile = document.createElement("button");
+  tile.className = "tile";
+  tile.innerHTML = '<span class="art"><img width="600" height="420" alt="" src="/images/'+num+'.svg"></span>'
+    + '<span class="caption"><span class="num">'+num+'</span>'+title+'</span>';
+  tile.onclick = () => show(i);
+  $("grid").append(tile);
+});
+window.addEventListener("load", () => setTimeout(() => {
+  const nav = performance.getEntriesByType("navigation")[0];
+  const images = performance.getEntriesByType("resource").filter(e => e.initiatorType === "img");
+  const field = (e,key) => e.serverTiming?.find(t => t.name === key)?.description;
+  const ids = [nav,...images].map(e => field(e,"socket"));
+  const policy = field(nav,"policy");
+  if (policy) $("policy").textContent = "Keep-alive " + policy;
+  $("loaded").textContent = Array.from(document.images).filter(img => img.naturalWidth > 0).length + " / " + names.length;
+  if (ids.length === 25 && ids.every(Boolean)) $("connections").textContent = new Set(ids).size;
+  $("timing").textContent = Math.round(nav.loadEventEnd - nav.startTime) + " ms";
+},0));
+</script>
+</body>
+</html>

@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+<title>Distant hills</title><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f6ae88"/><stop offset="1" stop-color="#f9e0b8"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#d8674c"/><stop offset="1" stop-color="#673348"/></linearGradient>
+<pattern id="paper" width="51" height="53" patternUnits="userSpaceOnUse"><path stroke="#fff7d9" stroke-opacity=".32" d="
+M16 51h1M14 22h1M42 8h1M9 15h1M6 43h1M37 12h1M7 5h1M10 23h1M35 28h1M14 8h1M20 33h1M50 49h1M16 34h1M16 51h1M5 31h1M24 46h1M40 37h1M6 41h1M42 24h1M18 3h1M9 9h1M43 7h1M50 43h1M19 25h1M0 26h1M38 45h1M33 24h1M44 2h1M37 35h1M14 9h1M44 46h1M14 13h1M50 16h1M1 47h1M6 39h1M17 42h1M22 51h1M29 0h1M19 32h1M24 15h1M22 31h1M14 30h1M47 24h1M33 16h1M46 7h1M47 4h1M32 18h1M27 36h1M16 40h1M41 50h1M23 28h1M0 15h1M12 42h1M9 2h1M47 7h1M19 0h1M13 46h1M37 7h1M28 52h1M13 27h1M3 45h1M7 1h1M41 38h1M46 41h1M42 13h1"/></pattern></defs>
+<rect width="600" height="420" fill="url(#sky)"/>
+<circle cx="194" cy="89" r="82" fill="#e34730" opacity="0.09"/>
+<circle cx="194" cy="89" r="70" fill="#e34730" opacity="1"/>
+<path fill="#f9e0b8" d="M441 93q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#f9e0b8" d="M260 151q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#f9e0b8" d="M461 85q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#f9e0b8" d="M504 120q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#f9e0b8" d="M170 172q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#f9e0b8" d="M205 93q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#f9e0b8" d="M114 123q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#d8674c" d="M-10 241 Q68 233 137 168 Q207 180 620 249 V430H-10Z" />
+<path fill="#262442" d="M137 168 Q207 180 620 249V430H37 Q263 206 137 168" opacity=".32"/>
+<path fill="#a74242" d="M-10 298 Q75 290 151 225 Q221 237 620 306 V430H-10Z" />
+<path fill="#262442" d="M151 225 Q221 237 620 306V430H51 Q277 263 151 225" opacity=".32"/>
+<path fill="#673348" d="M-10 355 Q219 347 439 282 Q509 294 620 363 V430H-10Z" />
+<path fill="#262442" d="M439 282 Q509 294 620 363V430H339 Q565 320 439 282" opacity=".32"/>
+<path fill="#262442" d="M-10 412 Q114 404 228 339 Q298 351 620 420 V430H-10Z" />
+<path fill="#262442" d="M228 339 Q298 351 620 420V430H128 Q354 377 228 339" opacity=".32"/>
+<path fill="#262442" d="M185 260l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="188" cy="244" r="2" fill="#262442" opacity="1"/>
+<path fill="#262442" d="M206 254l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="209" cy="238" r="2" fill="#262442" opacity="1"/>
+<path fill="#262442" d="M227 248l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="230" cy="232" r="2" fill="#262442" opacity="1"/>
+<path fill="#262442" d="M385 48q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q395 50 385 48" />
+<path fill="#262442" d="M422 95q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q432 97 422 95" />
+<path fill="#262442" d="M459 75q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q469 77 459 75" />
+<rect width="600" height="420" fill="url(#paper)"/></svg>

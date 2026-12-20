@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 420" width="600" height="420">
+<title>Golden hour</title><defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#f9ba5b"/><stop offset="1" stop-color="#ffe9ae"/></linearGradient>
+<linearGradient id="lake" x2="0" y2="1"><stop stop-color="#e39037"/><stop offset="1" stop-color="#9b422d"/></linearGradient>
+<pattern id="paper" width="51" height="53" patternUnits="userSpaceOnUse"><path stroke="#fff7d9" stroke-opacity=".32" d="
+M27 4h1M50 13h1M4 43h1M36 7h1M18 1h1M35 19h1M48 25h1M46 36h1M47 48h1M23 23h1M15 0h1M32 29h1M0 23h1M0 50h1M33 29h1M36 46h1M44 6h1M25 22h1M8 48h1M1 43h1M35 20h1M31 49h1M45 39h1M23 48h1M33 49h1M20 46h1M17 34h1M32 2h1M25 48h1M15 8h1M50 16h1M26 17h1M35 16h1M44 44h1M47 3h1M9 3h1M17 32h1M41 4h1M28 11h1M17 50h1M44 51h1M21 5h1M7 25h1M50 42h1M32 12h1M29 36h1M33 28h1M9 24h1M36 0h1M31 35h1M1 24h1M40 49h1M7 6h1M9 11h1M14 27h1M17 5h1M13 20h1M20 17h1M49 5h1M23 45h1M10 45h1M15 24h1M34 44h1M49 18h1M23 49h1"/></pattern></defs>
+<rect width="600" height="420" fill="url(#sky)"/>
+<circle cx="402" cy="132" r="67" fill="#fff5cb" opacity="0.09"/>
+<circle cx="402" cy="132" r="55" fill="#fff5cb" opacity="1"/>
+<path fill="#ffe9ae" d="M384 137q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe9ae" d="M214 73q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe9ae" d="M24 103q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe9ae" d="M-61 58q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe9ae" d="M138 100q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe9ae" d="M339 75q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#ffe9ae" d="M409 168q30 -5 52 -3q32 -17 68 -2l65 5Z" opacity=".53"/>
+<path fill="#e39037" d="M-10 241 Q169 233 338 168 Q408 180 620 249 V430H-10Z" />
+<path fill="#522e2d" d="M338 168 Q408 180 620 249V430H238 Q464 206 338 168" opacity=".32"/>
+<path fill="#d06534" d="M-10 298 Q77 290 155 225 Q225 237 620 306 V430H-10Z" />
+<path fill="#522e2d" d="M155 225 Q225 237 620 306V430H55 Q281 263 155 225" opacity=".32"/>
+<path fill="#9b422d" d="M-10 355 Q202 347 405 282 Q475 294 620 363 V430H-10Z" />
+<path fill="#522e2d" d="M405 282 Q475 294 620 363V430H305 Q531 320 405 282" opacity=".32"/>
+<path fill="#522e2d" d="M-10 412 Q184 404 369 339 Q439 351 620 420 V430H-10Z" />
+<path fill="#522e2d" d="M369 339 Q439 351 620 420V430H269 Q495 377 369 339" opacity=".32"/>
+<path fill="#522e2d" d="M185 260l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="188" cy="244" r="2" fill="#522e2d" opacity="1"/>
+<path fill="#522e2d" d="M206 254l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="209" cy="238" r="2" fill="#522e2d" opacity="1"/>
+<path fill="#522e2d" d="M227 248l2 -13 3 -2 3 15h-3l-1 -5 -1 5Z" />
+<circle cx="230" cy="232" r="2" fill="#522e2d" opacity="1"/>
+<path fill="#522e2d" d="M102 87q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q112 89 102 87" />
+<path fill="#522e2d" d="M139 70q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q149 72 139 70" />
+<path fill="#522e2d" d="M176 54q9 -2 15 6q2 -7 12 -10q-9 5 -11 15Q186 56 176 54" />
+<rect width="600" height="420" fill="url(#paper)"/></svg>

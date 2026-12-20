@@ -1,0 +1,17 @@
+test_file_not_found (test_server.HTTPTests.test_file_not_found) ... ok
+test_forced_close (test_server.HTTPTests.test_forced_close) ... ok
+test_fragmented_header (test_server.HTTPTests.test_fragmented_header) ... ok
+test_head_has_length_and_no_body_even_on_error (test_server.HTTPTests.test_head_has_length_and_no_body_even_on_error) ... ok
+test_http_10_requires_opt_in_for_reuse (test_server.HTTPTests.test_http_10_requires_opt_in_for_reuse) ... ok
+test_index_and_query (test_server.HTTPTests.test_index_and_query) ... ok
+test_keep_alive_request_limit (test_server.HTTPTests.test_keep_alive_request_limit) ... ok
+test_malformed_requests (test_server.HTTPTests.test_malformed_requests) ... ok
+test_other_methods (test_server.HTTPTests.test_other_methods) ... ok
+test_path_restrictions (test_server.HTTPTests.test_path_restrictions) ... ok
+test_pipelined_requests_keep_order (test_server.HTTPTests.test_pipelined_requests_keep_order) ... ok
+test_simultaneous_clients (test_server.HTTPTests.test_simultaneous_clients) ... ok
+
+----------------------------------------------------------------------
+Ran 12 tests in 0.949s
+
+OK

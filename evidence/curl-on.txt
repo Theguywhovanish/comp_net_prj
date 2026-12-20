@@ -1,0 +1,168 @@
+$ curl -q --noproxy * --http1.1 -sv -o - http://127.0.0.1:64217/ -o - http://127.0.0.1:64217/images/01.svg
+*   Trying 127.0.0.1:64217...
+* Established connection to 127.0.0.1 (127.0.0.1 port 64217) from 127.0.0.1 port 64218 
+* using HTTP/1.x
+> GET / HTTP/1.1
+
+> Host: 127.0.0.1:64217
+
+> User-Agent: curl/8.23.0
+
+> Accept: */*
+
+> 
+
+* Request completely sent off
+< HTTP/1.1 200 OK
+
+< Date: Sat, 19 Dec 2026 09:26:34 GMT
+
+< Content-Type: text/html; charset=utf-8
+
+< Content-Length: 7187
+
+< Cache-Control: no-store
+
+< Connection: Keep-Alive
+
+< X-Connection-Id: 1
+
+< Server-Timing: socket;desc="1", policy;desc="on"
+
+< 
+
+* Connection #0 to host 127.0.0.1:64217 left intact
+* Reusing existing http: connection with host 127.0.0.1
+> GET /images/01.svg HTTP/1.1
+
+> Host: 127.0.0.1:64217
+
+> User-Agent: curl/8.23.0
+
+> Accept: */*
+
+> 
+
+* Request completely sent off
+< HTTP/1.1 200 OK
+
+< Date: Sat, 19 Dec 2026 09:26:34 GMT
+
+< Content-Type: image/svg+xml
+
+< Content-Length: 7565
+
+< Cache-Control: no-store
+
+< Connection: Keep-Alive
+
+< X-Connection-Id: 1
+
+< Server-Timing: socket;desc="1", policy;desc="on"
+
+< 
+
+* Connection #0 to host 127.0.0.1:64217 left intact
+
+$ curl -q --noproxy * --http1.1 -sv -I -o - http://127.0.0.1:64217/
+*   Trying 127.0.0.1:64217...
+* Established connection to 127.0.0.1 (127.0.0.1 port 64217) from 127.0.0.1 port 64219 
+* using HTTP/1.x
+> HEAD / HTTP/1.1
+
+> Host: 127.0.0.1:64217
+
+> User-Agent: curl/8.23.0
+
+> Accept: */*
+
+> 
+
+* Request completely sent off
+< HTTP/1.1 200 OK
+
+< Date: Sat, 19 Dec 2026 09:26:34 GMT
+
+< Content-Type: text/html; charset=utf-8
+
+< Content-Length: 7187
+
+< Cache-Control: no-store
+
+< Connection: Keep-Alive
+
+< X-Connection-Id: 2
+
+< Server-Timing: socket;desc="2", policy;desc="on"
+
+< 
+
+* Connection #0 to host 127.0.0.1:64217 left intact
+
+$ curl -q --noproxy * --http1.1 -sv -o - http://127.0.0.1:64217/missing
+*   Trying 127.0.0.1:64217...
+* Established connection to 127.0.0.1 (127.0.0.1 port 64217) from 127.0.0.1 port 64220 
+* using HTTP/1.x
+> GET /missing HTTP/1.1
+
+> Host: 127.0.0.1:64217
+
+> User-Agent: curl/8.23.0
+
+> Accept: */*
+
+> 
+
+* Request completely sent off
+< HTTP/1.1 404 Not Found
+
+< Date: Sat, 19 Dec 2026 09:26:34 GMT
+
+< Content-Type: text/plain; charset=utf-8
+
+< Content-Length: 14
+
+< Cache-Control: no-store
+
+< Connection: Keep-Alive
+
+< X-Connection-Id: 3
+
+< Server-Timing: socket;desc="3", policy;desc="on"
+
+< 
+
+* Connection #0 to host 127.0.0.1:64217 left intact
+
+$ curl -q --noproxy * --http1.1 -sv -H Host: -o - http://127.0.0.1:64217/
+*   Trying 127.0.0.1:64217...
+* Established connection to 127.0.0.1 (127.0.0.1 port 64217) from 127.0.0.1 port 64221 
+* using HTTP/1.x
+> GET / HTTP/1.1
+
+> User-Agent: curl/8.23.0
+
+> Accept: */*
+
+> 
+
+* Request completely sent off
+< HTTP/1.1 400 Bad Request
+
+< Date: Sat, 19 Dec 2026 09:26:34 GMT
+
+< Content-Type: text/plain; charset=utf-8
+
+< Content-Length: 16
+
+< Cache-Control: no-store
+
+< Connection: close
+
+< X-Connection-Id: 4
+
+< Server-Timing: socket;desc="4", policy;desc="off"
+
+< 
+
+* shutting down connection #0
